@@ -1,24 +1,21 @@
-# .gitignore
-# ignore build artifacts
-build/
-
-# ignore node_modules
+# Ignore node_modules and __pycache__ directories
 node_modules/
-
-# ignore IDE metadata
-.idea/
-
-# ignore VSCode metadata
-.vscode/
-
-# ignore pyc files
-*.pyc
-
-# ignore IDE logs
-*.log
-
-# ignore coverage reports
-coverage.xml
-
-# ignore pycache
 __pycache__/
+*.pyc
+*.pyo
+*.class
+
+# Ignore IDE files
+.idea/
+.vscode/
+*.iml
+
+# Ignore build artifacts
+/dist/
+/build/
+/target/
+
+# Ignore other stuff
+*.log
+*.tmp
+*.swp
