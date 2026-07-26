@@ -1,15 +1,24 @@
-__pycache__/
-*.pyc
-.pytest_cache/
-.env
-*.egg-info/
-dist/
+# .gitignore
+# ignore build artifacts
 build/
-.venv/
+
+# ignore node_modules
 node_modules/
-target/
-bin/
-obj/
-*.o
-*.so
-*.dylib/
+
+# ignore IDE metadata
+.idea/
+
+# ignore VSCode metadata
+.vscode/
+
+# ignore pyc files
+*.pyc
+
+# ignore IDE logs
+*.log
+
+# ignore coverage reports
+coverage.xml
+
+# ignore pycache
+__pycache__/
