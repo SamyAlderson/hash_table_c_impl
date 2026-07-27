@@ -1,27 +1,21 @@
-# ignore gitignore itself
-.gitignore
+# ignore .env file
+.env
 
-# ignore node_modules and yarn.lock
+# ignore node modules
 node_modules/
-yarn.lock
 
-# ignore IDE files
-.idea/
-.vscode/
+# ignore pycache
+__pycache__/
 
 # ignore build artifacts
 build/
 
-# ignore docker containers
-docker-compose.log
-docker-compose.log.*
+# ignore docker files
+docker*
 
-# ignore coverage reports
+# ignore coverage files
 coverage.xml
 coverage.html
 
-# ignore pyc files
-*.pyc
-
-# ignore __pycache__
-__pycache__/
+# ignore venv
+venv/
