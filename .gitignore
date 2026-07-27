@@ -1,21 +1,27 @@
-# Ignore node_modules and __pycache__ directories
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.class
+# ignore gitignore itself
+.gitignore
 
-# Ignore IDE files
+# ignore node_modules and yarn.lock
+node_modules/
+yarn.lock
+
+# ignore IDE files
 .idea/
 .vscode/
-*.iml
 
-# Ignore build artifacts
-/dist/
-/build/
-/target/
+# ignore build artifacts
+build/
 
-# Ignore other stuff
-*.log
-*.tmp
-*.swp
+# ignore docker containers
+docker-compose.log
+docker-compose.log.*
+
+# ignore coverage reports
+coverage.xml
+coverage.html
+
+# ignore pyc files
+*.pyc
+
+# ignore __pycache__
+__pycache__/
