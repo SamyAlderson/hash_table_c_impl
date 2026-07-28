@@ -1,21 +1,26 @@
-# ignore .env file
+# Ignore .idea directory
+.idea/
+
+# Ignore .vscode directory
+.vscode/
+
+# Ignore .env file
 .env
 
-# ignore node modules
-node_modules/
-
-# ignore pycache
+# Ignore __pycache__ directory
 __pycache__/
 
-# ignore build artifacts
+# Ignore build directory
 build/
 
-# ignore docker files
-docker*
+# Ignore dist directory
+dist/
 
-# ignore coverage files
-coverage.xml
-coverage.html
+# Ignore *.pyc files
+*.pyc
 
-# ignore venv
-venv/
+# Ignore *.pyo files
+*.pyo
+
+# Ignore .DS_Store file
+.DS_Store
